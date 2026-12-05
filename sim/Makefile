@@ -29,7 +29,7 @@ all: build/firmware.so build/garage_sim build/run_tests
 
 build/Button/Button.cpp:
 	@mkdir -p build
-	@for d in "$(BUTTON_DIR)" "$$HOME/Arduino/libraries/Button" \
+	@for d in "$(BUTTON_DIR)" "$$HOME/Arduino/libraries/Button" "$$HOME/Arduino/libraries/Button/src" \
 	          "/mnt/old/backup from main drive/documents/Arduino/libraries/Button"; do \
 		if [ -n "$$d" ] && [ -f "$$d/Button.cpp" ]; then ln -sfn "$$d" build/Button; exit 0; fi; \
 	done; \
